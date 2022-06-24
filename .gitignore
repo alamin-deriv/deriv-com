@@ -52,9 +52,6 @@ typings/
 *.tgz
 
 # dotenv environment variables file
-.env
-.env.development
-.env.production
 
 # gatsby files
 .cache/
@@ -74,7 +71,6 @@ yarn-error.log
 .next
 
 # VS code
-.vscode/
 .idea/
 
 # WebStorm
@@ -85,3 +81,4 @@ static/CNAME
 
 #Webpack
 webpack-bundle-report
+config.bat
